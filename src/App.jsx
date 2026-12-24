@@ -74,11 +74,11 @@ function ScrollToTopAndAnimations() {
       const pageTitles = {
         '/': 'SureVriksha — Insurance, Loans, GST, ITR & Tax Advisor in Bhubaneswar, Odisha | Pan-India & NRI Services',
         '/services': 'Complete Services Portfolio — Insurance, Loans, GST, ITR & CSC | SureVriksha',
-        '/about': 'About SureVriksha Financial Advisory — 10+ Years of Trusted Service',
-        '/reviews': 'Client Reviews & Ratings (4.9★) — SureVriksha Financial Advisory',
+        '/about': 'About SureVriksha Financial Services — 10+ Years of Trusted Service',
+        '/reviews': 'Client Reviews & Ratings (4.9★) — SureVriksha Financial Services',
         '/contact': 'Contact SureVriksha — Bhubaneswar Head Office & Pan-India Desk',
         '/blog': 'Financial Insights, Guides & Scheme Updates | SureVriksha Blog',
-        '/privacy': 'Privacy Policy — SureVriksha Financial Advisory'
+        '/privacy': 'Privacy Policy — SureVriksha Financial Services'
       };
       if (pageTitles[location.pathname]) {
         document.title = pageTitles[location.pathname];
