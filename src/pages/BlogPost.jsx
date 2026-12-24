@@ -36,7 +36,7 @@ export default function BlogPost() {
         },
         'publisher': {
           '@type': 'Organization',
-          'name': 'SureVriksha Financial Advisory',
+          'name': 'SureVriksha Financial Services',
           'logo': {
             '@type': 'ImageObject',
             'url': 'https://www.surevriksha.in/images/logo.png'
@@ -71,7 +71,7 @@ export default function BlogPost() {
   }
 
   const shareUrl = typeof window !== 'undefined' ? window.location.href : `https://www.surevriksha.in/blog/${post.slug}`;
-  const shareText = encodeURIComponent(`${post.title} - SureVriksha Financial Advisory`);
+  const shareText = encodeURIComponent(`${post.title} - SureVriksha Financial Services`);
 
   return (
     <main className="blog-post-page">

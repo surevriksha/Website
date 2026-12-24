@@ -28,7 +28,7 @@ export default function Privacy() {
             </ol>
           </div>
           <div className="privacy-section">
-            <p>SureVriksha Financial Advisory ("we," "our," or "us") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our website or advisory services. By accessing our services, you consent to the practices described here.</p>
+            <p>SureVriksha Financial Services ("we," "our," or "us") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our website or services. By accessing our services, you consent to the practices described here.</p>
           </div>
           <div className="privacy-section" id="s1">
             <h2>1. Information We Collect</h2>
@@ -73,7 +73,7 @@ export default function Privacy() {
           </div>
           <div className="privacy-section" id="s9">
             <h2>9. Contact Us About Privacy</h2>
-            <p><strong>Data Controller:</strong> SureVriksha Financial Advisory<br/>
+            <p><strong>Data Controller:</strong> SureVriksha Financial Services<br/>
             <strong>Email:</strong> <a href="mailto:privacy@surevriksha.com">privacy@surevriksha.com</a><br/>
             <strong>Phone:</strong> <a href="tel:+919583425025">+91 95834 25025</a><br/>
             <strong>WhatsApp:</strong> <a href="https://wa.me/919583425025" target="_blank" rel="noopener noreferrer">+91 95834 25025</a></p>

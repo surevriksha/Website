@@ -1,4 +1,4 @@
-# robots.txt for SureVriksha Financial Advisory (https://www.surevriksha.in)
+# robots.txt for SureVriksha Financial Services (https://www.surevriksha.in)
 User-agent: *
 Allow: /
 # Prevent search engine crawlers from indexing internal pre-filled contact queries

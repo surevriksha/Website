@@ -30,7 +30,7 @@ export default function About() {
             <div className="why-big-card about-card-visual reveal" style={{ position: 'relative' }}>
               <div className="wbc-logo-row">
                 <img src="/images/logo.png" alt="SureVriksha" className="wbc-logo"/>
-                <div><div className="wbc-brand">SureVriksha</div><div className="wbc-sub">Financial Advisory • Est. 2014</div></div>
+                <div><div className="wbc-brand">SureVriksha</div><div className="wbc-sub">Financial Services • Est. 2014</div></div>
               </div>
               <div className="wbc-grid">
                 <div className="wbc-stat"><div className="wbc-num">40+</div><div className="wbc-lbl">Top Insurers</div></div>

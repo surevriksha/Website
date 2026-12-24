@@ -22,18 +22,18 @@ const pages = [
   },
   {
     path: 'about',
-    title: 'About SureVriksha Financial Advisory — 10+ Years of Trusted Service',
-    description: 'Learn about SureVriksha Financial Advisory, headquartered in Kalinga Vihar, Bhubaneswar. IRDAI-certified financial planners serving 2,000+ families with a 98% claim settlement ratio.'
+    title: 'About SureVriksha Financial Services — 10+ Years of Trusted Service',
+    description: 'Learn about SureVriksha Financial Services, headquartered in Kalinga Vihar, Bhubaneswar. IRDAI-certified financial planners serving 2,000+ families with a 98% claim settlement ratio.'
   },
   {
     path: 'reviews',
-    title: 'Client Reviews & Ratings (4.9★) — SureVriksha Financial Advisory',
+    title: 'Client Reviews & Ratings (4.9★) — SureVriksha Financial Services',
     description: 'Read 500+ verified customer reviews for health insurance claims, term life protection, GST compliance, and loan subsidies with SureVriksha.'
   },
   {
     path: 'contact',
     title: 'Contact SureVriksha — Bhubaneswar Head Office & Pan-India Desk',
-    description: 'Get in touch with SureVriksha Financial Advisory. Call or WhatsApp +91 95834 25025 for a free consultation on insurance, tax filings, or loan subsidies.'
+    description: 'Get in touch with SureVriksha Financial Services. Call or WhatsApp +91 95834 25025 for a free consultation on insurance, tax filings, or loan subsidies.'
   },
   {
     path: 'blog',
@@ -42,8 +42,8 @@ const pages = [
   },
   {
     path: 'privacy',
-    title: 'Privacy Policy — SureVriksha Financial Advisory',
-    description: 'SureVriksha Financial Advisory privacy policy regarding personal data protection, IRDAI compliance, and client confidential information.'
+    title: 'Privacy Policy — SureVriksha Financial Services',
+    description: 'SureVriksha Financial Services privacy policy regarding personal data protection, IRDAI compliance, and client confidential information.'
   }
 ];
 

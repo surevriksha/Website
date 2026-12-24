@@ -34,7 +34,7 @@ export default function Header() {
             <img src="/images/logo.png" alt="SureVriksha Logo" className="logo-img" width="52" height="52" />
             <div className="logo-text-wrap">
               <span className="logo-name">SureVriksha</span>
-              <span className="logo-sub">Financial Advisory</span>
+              <span className="logo-sub">Financial Services</span>
             </div>
           </Link>
           <ul className="nav-links" role="list">

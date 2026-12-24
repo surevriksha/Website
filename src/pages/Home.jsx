@@ -156,7 +156,7 @@ export default function Home() {
                   <img src="/images/logo.png" alt="SureVriksha Logo" className="hvc-logo" />
                   <div>
                     <div className="hvc-brand-name">SureVriksha</div>
-                    <div className="hvc-brand-sub">Advisory &amp; Services</div>
+                    <div className="hvc-brand-sub">Financial Services</div>
                   </div>
                 </div>
                 <div className="hvc-stats">
@@ -537,7 +537,7 @@ export default function Home() {
                   <img src="/images/logo.png" alt="SureVriksha" className="wbc-logo" />
                   <div>
                     <div className="wbc-brand">SureVriksha</div>
-                    <div className="wbc-sub">Financial Advisory</div>
+                    <div className="wbc-sub">Financial Services</div>
                   </div>
                 </div>
                 <div className="wbc-grid">
@@ -709,7 +709,7 @@ export default function Home() {
       <section style={{ padding: '3rem 0', background: '#fafdf7', borderTop: '1px solid #d8e8dc' }}>
         <div className="container">
           <div style={{ maxWidth: '840px', margin: '0 auto', textAlign: 'center', fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: '1.6' }}>
-            <p><strong>SureVriksha Financial Advisory</strong> — Head Office: Kalinga Vihar, Bhubaneswar, Odisha, 751019.</p>
+            <p><strong>SureVriksha Financial Services</strong> — Head Office: Kalinga Vihar, Bhubaneswar, Odisha, 751019.</p>
             <p style={{ marginTop: '0.5rem' }}>
               IRDAI-certified insurance advisory (health, term life, commercial, motor), GST registration &amp; return filings, ITR tax audits, Mudra &amp; PMEGP loan subsidies, GEM &amp; OEM portal registrations, and CSC government certificates. Serving clients across Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, all states across India, and global NRI clients.
             </p>

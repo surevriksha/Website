@@ -11,7 +11,7 @@ export default function Footer() {
               <img src="/images/logo.png" alt="SureVriksha" className="footer-logo-img" width="48" height="48" />
               <div>
                 <div className="footer-logo-name">SureVriksha</div>
-                <div className="footer-logo-sub">Financial Advisory</div>
+                <div className="footer-logo-sub">Financial Services</div>
               </div>
             </div>
             <p className="footer-brand-desc">Your lifelong partner in insurance and financial planning. Protecting families across India since 2014 with honesty, expertise, and genuine care.</p>
@@ -93,7 +93,7 @@ export default function Footer() {
         </div>
         <div className="footer-gold-bar"></div>
         <div className="footer-bottom">
-          <p>© 2026 SureVriksha Financial Advisory. All rights reserved. | Verified &amp; Certified PBPartner POSP (PBPartners is a brand of Policybazaar Insurance Brokers Pvt. Ltd.) | IRDAI Regulated.</p>
+          <p>© 2026 SureVriksha Financial Services. All rights reserved. | Verified &amp; Certified PBPartner POSP (PBPartners is a brand of Policybazaar Insurance Brokers Pvt. Ltd.) | IRDAI Regulated.</p>
           <Link to="/privacy">Privacy Policy</Link>
         </div>
       </div>
